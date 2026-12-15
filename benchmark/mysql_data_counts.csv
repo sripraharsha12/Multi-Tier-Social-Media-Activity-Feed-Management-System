@@ -1,0 +1,9 @@
+Database,Data_Type,Count
+MySQL,users,5
+MySQL,posts,9
+MySQL,follows,9
+MySQL,likes,13
+MySQL,comments,8
+MySQL,comment_replies,6
+MySQL,shares,6
+MySQL,views,16

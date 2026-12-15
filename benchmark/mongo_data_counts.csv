@@ -1,0 +1,9 @@
+Database,Data_Type,Count
+MongoDB,users,5
+MongoDB,posts,8
+MongoDB,follows,9
+MongoDB,likes,12
+MongoDB,comments,8
+MongoDB,comment_replies,7
+MongoDB,shares,6
+MongoDB,views,16
